@@ -1,0 +1,25 @@
+{
+  "x_position": 1226,
+  "top_boundary": 351,
+  "bottom_boundary": 915,
+  "gray_normal": [
+    47,
+    47,
+    47
+  ],
+  "gray_hover": [
+    37,
+    37,
+    37
+  ],
+  "pink_normal": [
+    255,
+    59,
+    92
+  ],
+  "pink_hover": [
+    239,
+    41,
+    80
+  ]
+}
